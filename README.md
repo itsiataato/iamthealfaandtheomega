@@ -24,7 +24,7 @@
 <div align="center">
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Don't be a loser in your own fantasy. — Unknown"</i></p>
+<p align="center"><i>"The insult only works, if you accept it. — Diogenes"</i></p>
 <!-- QUOTE_END -->
 
 </div>
