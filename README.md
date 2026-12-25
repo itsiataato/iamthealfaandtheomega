@@ -24,7 +24,7 @@
 <div align="center">
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Don't trust anyone, remember the devil was once an Angel. — Unknown"</i></p>
+<p align="center"><i>"Your brain is powerful enough to create fear. Imagine what it can do when it creates hope. — Jared Leonard"</i></p>
 <!-- QUOTE_END -->
 
 </div>
